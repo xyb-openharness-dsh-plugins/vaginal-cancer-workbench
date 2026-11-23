@@ -1,0 +1,5 @@
+- insert:
+    - id: vaginal-main
+      name: "@xyb-community/vaginal-cancer-workbench"
+      config:
+        root: !!js dshHomePath('vaginal')

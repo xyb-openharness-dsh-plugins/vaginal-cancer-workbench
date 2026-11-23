@@ -1,0 +1,28 @@
+{
+  "packageName": "@xyb-community/vaginal-cancer-workbench",
+  "title": "小兰宝 VagiPal · 阴道癌（Vaginal Cancer）患者与照护者工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/vaginal-cancer-workbench",
+  "description": "阴道癌（Vaginal Cancer · 小兰宝 VagiPal · NCCN #58）患者与照护者的本机优先工作台：FIGO 临床分期与原发部位定位、HPV/p16 病理档案、根治性放化疗（EBRT + 近距离放疗 Brachytherapy 总疗程与 EQD2 剂量追踪）、放疗后阴道扩张器康复与盆底/放射性直肠膀胱炎随访、SCC-Ag 肿瘤标志物曲线与私密健康三出口分级管理",
+  "slug": "vaginal",
+  "layoutMode": "business-first",
+  "businessWidth": 0.65,
+  "targetUsers": "原发性阴道癌患者本人与协助记录的家属/照护者",
+  "scenario": "确诊病理分型与 FIGO 分期建档、外照射联合腔内/插植近距离放疗疗程追踪、放疗后阴道狭窄扩张康复与放射性直肠/膀胱副反应记录、SCC-Ag 与盆腔 MRI 长期随访、临床试验匹配及复诊沟通准备",
+  "coreFlow": [
+    "进入工作台并配置本机病历持久化安全目录",
+    "录入并追踪 SCC-Ag、血红蛋白 Hb、中性粒细胞 ANC、肌酐 Cr、放疗累计 EQD2 剂量、总疗程天数、阴道扩张依从度与盆底疼痛/出血评分等核心监测指标",
+    "记录病理活检、FIGO 分期、外照射与近距离放疗事件、放射副反应/瘘管预警及扩张器康复流水",
+    "检索匹配阴道癌临床试验并导出复诊沟通摘要（私密记录三出口隔离）"
+  ],
+  "completion": "完成阴道癌 FIGO 分期与病理档案、放化疗 EBRT+Brachytherapy 剂量与总疗程追踪、放疗后扩张康复与毒副反应记录、临床试验匹配及复诊摘要导出，全量持久化于本机 SQLite",
+  "disease": {
+    "name": "阴道癌",
+    "en": "Vaginal Cancer",
+    "slug": "vaginal",
+    "brandZh": "小兰宝",
+    "brandEn": "VagiPal",
+    "catalogNo": "NCCN #58",
+    "logoChar": "兰",
+    "icd10": "C52"
+  }
+}
